@@ -17,10 +17,6 @@
   <img alt="Renderer" src="https://img.shields.io/badge/Renderer-WebView-2F7567">
 </p>
 
-<p align="center">
-  <img src="assets/readme/applet-qrcode.jpg" alt="小白工具箱小程序二维码" width="220">
-</p>
-
 > [!IMPORTANT]
 > 本项目是一个偏本地化运行的微信小程序工具箱。多数计算与图片处理能力在小程序端完成，不依赖后端服务；工具入口、搜索关键词和分类信息集中维护在 `utils/tool-catalog.js`。
 
@@ -190,23 +186,3 @@ npm install
 - 新增页面后同时检查首页入口、搜索结果、返回路径和隐私权限描述。
 
 ---
-
-## 🤝 参与方式
-
-欢迎通过以下方式参与维护：
-
-- 提交 Issue 反馈 Bug 或功能建议。
-- 提交 Pull Request 补充工具、修复问题或完善文档。
-- 新增工具时请同步更新 `app.json` 和 `utils/tool-catalog.js`。
-
----
-
-## 🔗 友链与致谢
-
-感谢 [Linux Do](https://linux.do/) 社区佬们的支持。
-
----
-
-<p align="center">
-  Made with care for daily tools.
-</p>
