@@ -202,3 +202,12 @@ npm install
 - 新增页面后同时检查首页入口、搜索结果、返回路径和隐私权限描述。
 
 ---
+
+## 公众号
+
+<p align="center">
+  <img src="docs/readme-assets/wechat-official-account.png" alt="江湖事真有趣公众号二维码" width="420" />
+</p>
+
+<p align="center"><strong>关注公众号 江湖事真有趣</strong></p>
+<p align="center">本公众号只作为本人的额外联系方式，不作为知识分享</p>
